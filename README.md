@@ -123,3 +123,4 @@ Yes, the same document can hold RDP, SSH, VNC and web connections, and each type
 Royal Ts is a product of Royal Apps GmbH. Windows is a trademark of Microsoft Corporation. Connection protocols referenced belong to their respective owners. Feature names and dialog labels follow the vendor's published documentation and may differ between releases.
 
 <!-- m:746b2e5f39 -->
+
